@@ -1,1 +1,2 @@
 git subtree pull --prefix packages/swift-protobuf https://github.com/apple/swift-protobuf main --squash
+git subtree pull --prefix packages/swift-subprocess https://github.com/swiftlang/swift-subprocess.git main --squash
