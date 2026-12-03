@@ -1,0 +1,1 @@
+git subtree pull --prefix packages/swift-protobuf https://github.com/apple/swift-protobuf main --squash
