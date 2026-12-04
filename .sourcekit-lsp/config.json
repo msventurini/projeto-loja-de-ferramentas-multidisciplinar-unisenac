@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/swiftlang/sourcekit-lsp/refs/heads/release/6.4.x/config.schema.json",
+  
+  "swiftPublishDiagnosticsDebounceDuration": 0,
+  "backgroundIndexing": true,
+  "backgroundPreparationMode": "build",
+  "preparationBatchingStrategy": {
+    "batchSize": 1,
+    "strategy": "fixedTargetBatchSize"
+  },
+  "swiftPM": {
+    
+  }
+
+
+}

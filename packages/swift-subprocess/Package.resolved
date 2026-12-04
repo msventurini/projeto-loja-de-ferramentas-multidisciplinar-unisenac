@@ -1,0 +1,15 @@
+{
+  "originHash" : "9f9f40820de470b3a2d431a6d3fe175c447676aed24ccc476f590168554704ec",
+  "pins" : [
+    {
+      "identity" : "swift-system",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-system",
+      "state" : {
+        "revision" : "640e5755b5826f4437eaeedd366fd776737db62c",
+        "version" : "1.9.0"
+      }
+    }
+  ],
+  "version" : 3
+}

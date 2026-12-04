@@ -1,23 +1,8 @@
 {
     "folders": [
-        {
-            "path": "py-powertool-repair-shop-api"
-        },
-        {
-            "path": "py-hardware-store-parking-api",
-        },
-        {
-            "path": "py-shared-libs/database-helper-kit",
-            "name": "database-helper-kit"
-        },
-        {
-            "path": "py-shared-libs/vehicle-management-kit",
-            "name": "vehicle-management-kit"
-        },
-        {
-            "path": ".",
-            "name": "other",  
-        }
+      {
+        "path": "."
+      }
     ],
     "settings": {
         "files.exclude": {
@@ -61,7 +46,73 @@
             "generateDocstring": false
         },
         "chat.agent.sandbox.network.allowNetwork": false,
-        
+        "swift.createTasksForLibraryProducts": true,
+        "swift.backgroundCompilation": true
     },
+    
+    // "launch": {
+    //     "configurations": [
+    //         {
+    //             "type": "swift",
+    //             "request": "launch",
+    //             "args": [],
+    //             "cwd": "${workspaceFolder:projeto-poo-unisenac}/packages/swift-protobuf",
+    //             "name": "Debug protoc-gen-swift (projeto-poo-unisenac/packages/swift-protobuf)",
+    //             "target": "protoc-gen-swift",
+    //             "configuration": "debug",
+    //             "preLaunchTask": "swift: Build Debug protoc-gen-swift (projeto-poo-unisenac/packages/swift-protobuf)"
+    //         },
+    //         {
+    //             "type": "swift",
+    //             "request": "launch",
+    //             "args": [],
+    //             "cwd": "${workspaceFolder:projeto-poo-unisenac}/packages/swift-protobuf",
+    //             "name": "Release protoc-gen-swift (projeto-poo-unisenac/packages/swift-protobuf)",
+    //             "target": "protoc-gen-swift",
+    //             "configuration": "release",
+    //             "preLaunchTask": "swift: Build Release protoc-gen-swift (projeto-poo-unisenac/packages/swift-protobuf)"
+    //         },
+    //         {
+    //             "type": "swift",
+    //             "request": "launch",
+    //             "args": [],
+    //             "cwd": "${workspaceFolder:projeto-poo-unisenac}/packages/swift-protobuf",
+    //             "name": "Debug protoc (projeto-poo-unisenac/packages/swift-protobuf)",
+    //             "target": "protoc",
+    //             "configuration": "debug",
+    //             "preLaunchTask": "swift: Build Debug protoc (projeto-poo-unisenac/packages/swift-protobuf)"
+    //         },
+    //         {
+    //             "type": "swift",
+    //             "request": "launch",
+    //             "args": [],
+    //             "cwd": "${workspaceFolder:projeto-poo-unisenac}/packages/swift-protobuf",
+    //             "name": "Release protoc (projeto-poo-unisenac/packages/swift-protobuf)",
+    //             "target": "protoc",
+    //             "configuration": "release",
+    //             "preLaunchTask": "swift: Build Release protoc (projeto-poo-unisenac/packages/swift-protobuf)"
+    //         },
+    //         {
+    //             "type": "swift",
+    //             "request": "launch",
+    //             "args": [],
+    //             "cwd": "${workspaceFolder:projeto-poo-unisenac}/packages/swift-protobuf",
+    //             "name": "Debug Conformance (projeto-poo-unisenac/packages/swift-protobuf)",
+    //             "target": "Conformance",
+    //             "configuration": "debug",
+    //             "preLaunchTask": "swift: Build Debug Conformance (projeto-poo-unisenac/packages/swift-protobuf)"
+    //         },
+    //         {
+    //             "type": "swift",
+    //             "request": "launch",
+    //             "args": [],
+    //             "cwd": "${workspaceFolder:projeto-poo-unisenac}/packages/swift-protobuf",
+    //             "name": "Release Conformance (projeto-poo-unisenac/packages/swift-protobuf)",
+    //             "target": "Conformance",
+    //             "configuration": "release",
+    //             "preLaunchTask": "swift: Build Release Conformance (projeto-poo-unisenac/packages/swift-protobuf)"
+    //         }
+    //     ]
+    // },
 
 }
